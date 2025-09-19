@@ -1,0 +1,7 @@
+path: C:/Users/DELL/Downloads/Smart-Traffic-Light-System-with-OpenCV-YOLOv8m-main/Smart-Traffic-Light-System-with-OpenCV-YOLOv8m-main/dataa  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/train  # val images (relative to 'path')
+
+# Classes
+names:
+  0: ambulance
